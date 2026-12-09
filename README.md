@@ -31,4 +31,4 @@ El informe HTML queda en `htmlcov/index.html`. Para regenerar el reporte despué
 Validación de datos, creación/agendamiento de citas, detección de cruces de horario, cancelación, reprogramación, finalización de citas, creación de solicitudes y transiciones de estado.
 
 ## Repositorio
-Después de crear el repositorio público en GitHub, pega aquí su URL: **[PEGAR URL DEL REPOSITORIO]**
+URL: https://github.com/rudra1998/UniTurnos-Pruebas-Unitarias
